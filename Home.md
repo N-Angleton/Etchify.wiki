@@ -1,1 +1,3 @@
-Welcome to the Etchify wiki!
+Etchify is a single page web application that creates etchings from user uploaded photos. This is achieved through line recognition and shading that matches the perceived luminosity of the original image. Users are able to customize the produced etching through a variety of settings. This process is streamlined so that users need only make essential choices, and can explore more advanced settings if they wish.
+
+Create an etching [here](https://etchify.io)!
