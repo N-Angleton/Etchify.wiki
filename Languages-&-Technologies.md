@@ -1,1 +1,7 @@
-Test
+- Node.js
+- Vanilla DOM manipulation
+- HTML5
+- SCSS
+- Canvas API
+- Webpack for bundling javascript
+- Npm for managing dependencies
