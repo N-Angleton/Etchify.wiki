@@ -1,3 +1,7 @@
+
+![The_Great_Wave_off_Kanagawa](https://user-images.githubusercontent.com/98524285/183159149-35dfacca-8fb5-4318-abac-76972d490e17.png)
+
+
 For the etching, users are directed to upload an image, select a color, and select one of four styles: **Shade**, **Outline**, **Shade & Outline**, and **Silhouette**. Of additional note, among the advanced settings, users can decide the shading and outline colors separately and can opt for **Refine Outline**.
 
 <p align="center">
@@ -6,8 +10,8 @@ For the etching, users are directed to upload an image, select a color, and sele
 
 As an example image to be processed, we will use *The Great Wave off Kanagawa* by Hokusai.[^1] The woodblock print's contrast in brightness and solid colors are well-suited for the software, though great results can be achieved with a wide variety of images.
 
-<p width="450px" align="center">
-![The_Great_Wave_off_Kanagawa](https://user-images.githubusercontent.com/98524285/183158975-35799ec6-c6ab-4c2d-8f9a-407ef25961cc.png)
+<p align="center">
+  <img width="450" alt="The_Great_Wave_off_Kanagawa" src="https://user-images.githubusercontent.com/98524285/183158975-35799ec6-c6ab-4c2d-8f9a-407ef25961cc.png">
 </p>
 
 - **Shade** will analyze the original image as a grid of *n* by *n* cells, and will match the perceived luminance of each cell with an appropriate amount of shading. Each pixel is either shaded or not, meaning there are no intermediate tones. Given this, the luminance of a cell is purely a produce of what percentage of its pixels are shaded. The perceived luminance of each pixel in the cell is calculated from its *RGB* values and summed to determine the cell's overall luminance. This calculation is performed using an industry standard formula:<p align="center">Luminance = .299(R) + .587(G) + .114(B)[^2]</p>The size of *n* is referred to as the **Dimension of the Cell** and can be adjusted as an advanced setting. Increasing the **Dimension of the Cell** has a twofold impact: it simultaneously increases the pixellation of the resulting image, while also increasing the number of tones.
