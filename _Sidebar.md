@@ -1,6 +1,4 @@
-* ### [Home](https://github.com/N-Angleton/FastGram-working-title-/wiki)
-* ### [Description](https://github.com/N-Angleton/Etchify#description)
-* ### [Live Link](https://github.com/N-Angleton/Etchify#live)
+* ### [Home](https://github.com/N-Angleton/Etchify/wiki)
 * ### [Languages & Technologies](https://github.com/N-Angleton/Etchify/wiki/Languages-&-Technologies)
 * ### [On Features & Functions](https://github.com/N-Angleton/Etchify#on-features--functions)
 * ### [Code Example](https://github.com/N-Angleton/Etchify#code-example)
