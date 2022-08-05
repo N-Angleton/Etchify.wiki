@@ -1,5 +1,5 @@
 * ### [Home](https://github.com/N-Angleton/Etchify/wiki)
 * ### [Languages & Technologies](https://github.com/N-Angleton/Etchify/wiki/Languages-&-Technologies)
-* ### [On Features & Functions](https://github.com/N-Angleton/Etchify#on-features--functions)
+* ### [On Features & Functions](https://github.com/N-Angleton/Etchify/wiki/On-Features-&-Functions)
 * ### [Code Example](https://github.com/N-Angleton/Etchify#code-example)
 * ### [Future Considerations](https://github.com/N-Angleton/Etchify#future-considerations)
