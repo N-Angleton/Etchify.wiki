@@ -1,7 +1,3 @@
-
-![The_Great_Wave_off_Kanagawa](https://user-images.githubusercontent.com/98524285/183159149-35dfacca-8fb5-4318-abac-76972d490e17.png)
-
-
 For the etching, users are directed to upload an image, select a color, and select one of four styles: **Shade**, **Outline**, **Shade & Outline**, and **Silhouette**. Of additional note, among the advanced settings, users can decide the shading and outline colors separately and can opt for **Refine Outline**.
 
 <p align="center">
